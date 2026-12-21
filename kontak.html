@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KEKASIH - Kontak & Layanan Informasi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { title: ['"Bebas Neue"', 'sans-serif'], sans: ['"Plus Jakarta Sans"', 'sans-serif'] } } } }
+  </script>
+  <style>
+    .bg-pattern {
+      background-color: #028478;
+      background-color: #0d5c63; 
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(0, 0, 0, 0.15) 0%, transparent 40%),
+        linear-gradient(135deg, #116771 0%, #0d5c63 50%, #08434a 100%);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+  <!-- TOP BAR -->
+  <div class="bg-slate-900 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <span>Gerakan Wisata Bersih, Sehat & Higienis • Balikpapan Nyaman</span>
+      <a href="https://instagram.com/si.kekasih" target="_blank" class="hover:text-teal-300 font-semibold"><i class="fa-brands fa-instagram"></i> @si.kekasih</a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="logo-kekasih.jpeg" alt="Logo KEKASIH" class="w-10 h-10 rounded-xl object-cover shadow-md border border-teal-200">
+        <div>
+          <span class="font-title tracking-wider text-2xl text-teal-700 leading-none block">KEKASIH</span>
+          <span class="text-[10px] font-semibold text-slate-500 uppercase block">Keke Ajak Bersih, Sehat & Higienis</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-5 font-medium text-slate-600 text-sm">
+  <a href="index.html" class="hover:text-teal-600 transition">Beranda</a>
+  <a href="profil.html" class="hover:text-teal-600 transition">Profil &amp; Filosofi</a>
+  <a href="kelompok-jobdesk.html" class="hover:text-teal-600 transition">Kelompok &amp; Jobdesk</a>
+  <a href="cerita-kuliah.html" class="hover:text-teal-600 transition">Cerita Kuliah</a>
+  <a href="p3k.html" class="hover:text-teal-600 transition">Pertolongan Pertama</a>
+  <a href="edukasi.html" class="hover:text-teal-600 transition">Edukasi &amp; PHBS</a>
+  <a href="galeri.html" class="hover:text-teal-600 transition">Galeri &amp; Artikel</a>
+  <a href="kontak.html" class="hover:text-teal-600 transition">Kontak</a>
+</div>
+      <a href="p3k.html" class="px-4 py-2 rounded-full bg-teal-600 text-white text-xs font-semibold hover:bg-teal-700 transition shadow-sm">Panduan Darurat</a>
+    </div>
+  </nav>
+
+  <!-- HEADER SECTION DENGAN GRADASI -->
+  <header class="bg-pattern text-white py-12 px-4 shadow-md relative overflow-hidden text-center">
+    <div class="absolute -top-12 -left-12 w-64 h-64 bg-emerald-400/10 rounded-full blur-2xl pointer-events-none"></div>
+    <div class="max-w-3xl mx-auto relative z-10 space-y-2">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-[11px] font-semibold uppercase tracking-wider text-teal-100">
+        <i class="fa-solid fa-headset text-emerald-300"></i> Hubungi Kami
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight">Kontak & Layanan Informasi</h1>
+      <p class="text-teal-100 text-xs sm:text-sm max-w-xl mx-auto">Punya pertanyaan atau masukan seputar gerakan KEKASIH? Kirimkan pesanmu melalui formulir di bawah.</p>
+    </div>
+  </header>
+
+  <!-- CONTENT CONTAINER -->
+  <main class="flex-grow py-12 max-w-5xl mx-auto px-4">
+    
+    <div class="bg-white rounded-3xl border border-slate-200 shadow-xl p-8 sm:p-12 grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+      
+      <!-- KIRI: INFORMASI SEKRETARIAT -->
+      <div class="space-y-6">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Sekretariat</span>
+          <h3 class="text-2xl font-bold text-slate-900 mt-3">Pusat Koordinasi</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">Gerakan Pariwisata Sehat dan Higienis Kota Balikpapan.</p>
+        </div>
+
+        <div class="space-y-4 pt-2">
+          <div class="flex items-start gap-3.5 bg-slate-50 p-4 rounded-2xl border border-slate-100">
+            <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-slate-900">Lokasi Utama</p>
+              <p class="text-xs text-slate-600 mt-0.5">Balikpapan, Kalimantan Timur</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5 bg-slate-50 p-4 rounded-2xl border border-slate-100">
+            <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-slate-900">Media Sosial</p>
+              <a href="https://instagram.com/si.kekasih" target="_blank" class="text-xs text-teal-600 font-semibold hover:underline mt-0.5 block">@si.kekasih</a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5 bg-rose-50 p-4 rounded-2xl border border-rose-100">
+            <div class="w-10 h-10 rounded-xl bg-rose-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-rose-900">Emergency Call</p>
+              <p class="text-xs text-rose-700 font-bold mt-0.5">112 (Layanan Cepat Darurat)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KANAN: FORMULIR KIRIM PESAN -->
+      <div class="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200/80">
+        <h3 class="text-lg font-bold text-slate-900 mb-1">Kirim Pesan</h3>
+        <p class="text-xs text-slate-500 mb-6">Silakan isi formulir di bawah ini untuk terhubung dengan tim kami.</p>
+
+        <form onsubmit="event.preventDefault(); alert('Pesan berhasil terkirim! Terima kasih telah menghubungi KEKASIH.');" class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1.5">Nama Lengkap</label>
+            <input type="text" required placeholder="Contoh: Hania Andin" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 bg-white">
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1.5">Email Anda</label>
+            <input type="email" required placeholder="Contoh: email@domain.com" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 bg-white">
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1.5">Pesan / Pertanyaan</label>
+            <textarea rows="4" required placeholder="Tulis pesan atau pertanyaan..." class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 bg-white"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 bg-teal-600 text-white rounded-xl font-bold text-xs hover:bg-teal-700 transition shadow-lg flex items-center justify-center gap-2">
+            <i class="fa-solid fa-paper-plane"></i> Kirim Pesan Sekarang
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <div class="fixed bottom-6 right-6 z-50">
+    <a href="https://wa.me/" target="_blank" class="flex items-center gap-2 bg-emerald-600 text-white px-4 py-3 rounded-full shadow-2xl hover:bg-emerald-700 transition font-semibold text-xs tracking-wide">
+      <i class="fa-brands fa-whatsapp text-lg"></i> Tanya Tim KEKASIH
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 py-8 text-xs text-center border-t border-slate-800 mt-auto">
+    <p class="font-semibold text-slate-200">KEKASIH (Keke Ajak Bersih, Sehat, dan Higienis)</p>
+    <p class="mt-1">&copy; 2026 Media KEKASIH • Balikpapan Nyaman</p>
+  </footer>
+</body>
+</html>

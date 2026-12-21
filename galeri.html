@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KEKASIH - Galeri & Artikel Edukasi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { title: ['"Bebas Neue"', 'sans-serif'], sans: ['"Plus Jakarta Sans"', 'sans-serif'] } } } }
+  </script>
+  <style>
+    .bg-pattern {
+      background-color: #0d5c63; 
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(0, 0, 0, 0.15) 0%, transparent 40%),
+        linear-gradient(135deg, #116771 0%, #0d5c63 50%, #08434a 100%);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+  <!-- TOP BAR -->
+  <div class="bg-slate-900 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <span>Gerakan Wisata Bersih, Sehat & Higienis • Balikpapan Nyaman</span>
+      <a href="https://instagram.com/si.kekasih" target="_blank" class="hover:text-teal-300 font-semibold"><i class="fa-brands fa-instagram"></i> @si.kekasih</a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+       <img src="logo-kekasih.jpeg" alt="Logo KEKASIH" class="w-10 h-10 rounded-xl object-cover shadow-md border border-teal-200">
+        <div>
+          <span class="font-title tracking-wider text-2xl text-teal-700 leading-none block">KEKASIH</span>
+          <span class="text-[10px] font-semibold text-slate-500 uppercase block">Keke Ajak Bersih, Sehat & Higienis</span>
+        </div>
+      </a>
+     <div class="hidden md:flex items-center gap-4 font-medium text-slate-600 text-xs lg:text-sm whitespace-nowrap">
+  <a href="index.html" class="hover:text-teal-600 transition">Beranda</a>
+  <a href="profil.html" class="hover:text-teal-600 transition">Profil &amp; Filosofi</a>
+  <a href="anggota-kelompok.html" class="hover:text-teal-600 transition">Anggota &amp; Kelompok</a>
+  <a href="jobdesk.html" class="hover:text-teal-600 transition">Jobdesk</a>
+  <a href="p3k.html" class="hover:text-teal-600 transition">Pertolongan Pertama</a>
+  <a href="edukasi.html" class="hover:text-teal-600 transition">Edukasi &amp; PHBS</a>
+  <a href="galeri.html" class="hover:text-teal-600 transition">Galeri &amp; Artikel</a>
+  <a href="kontak.html" class="hover:text-teal-600 transition">Kontak</a>
+</div>
+      <a href="p3k.html" class="px-4 py-2 rounded-full bg-teal-600 text-white text-xs font-semibold hover:bg-teal-700 transition shadow-sm">Panduan Darurat</a>
+    </div>
+  </nav>
+
+  <!-- HEADER SECTION DENGAN GRADASI -->
+  <header class="bg-pattern text-white py-12 px-4 shadow-md relative overflow-hidden text-center">
+    <div class="absolute -top-12 -left-12 w-64 h-64 bg-emerald-400/10 rounded-full blur-2xl pointer-events-none"></div>
+    <div class="max-w-3xl mx-auto relative z-10 space-y-2">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-[11px] font-semibold uppercase tracking-wider text-teal-100">
+        <i class="fa-solid fa-images text-emerald-300"></i> Dokumentasi & Wawasan
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight">Galeri & Artikel KEKASIH</h1>
+      <p class="text-teal-100 text-xs sm:text-sm max-w-xl mx-auto">Potret keseruan edukasi aksi nyata serta kumpulan tips seputar pariwisata sehat.</p>
+    </div>
+  </header>
+
+  <!-- CONTENT CONTAINER -->
+  <main class="flex-grow py-12 max-w-6xl mx-auto px-4 space-y-16">
+    
+    <!-- SECTION 1: GALERI DOKUMENTASI KEGIATAN -->
+    <div>
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Dokumentasi Aksi</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">Potret Kegiatan Lapangan</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Foto 1 -->
+        <div class="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 group flex flex-col justify-between">
+          <div class="h-64 overflow-hidden bg-slate-900 relative flex items-center justify-center">
+            <img src="kegiatan1.jpeg" alt="Aksi Bersih Wisata" class="w-full h-full object-contain">
+            <span class="absolute top-3 left-3 bg-teal-600 text-white text-[10px] font-bold px-3 py-1 rounded-full z-10 shadow">Clean Up</span>
+          </div>
+          <div class="p-6">
+            <h4 class="font-bold text-slate-900 text-base mb-1.5">Aksi Bersih Pantai & Hutan Kota</h4>
+            <p class="text-xs text-slate-500 leading-relaxed">Kolaborasi bersama relawan muda membersihkan area wisata dari sampah plastik demi kelestarian alam.</p>
+          </div>
+        </div>
+
+        <!-- Foto 2 -->
+        <div class="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 group flex flex-col justify-between">
+          <div class="h-64 overflow-hidden bg-slate-900 relative flex items-center justify-center">
+            <img src="kegiatan2.jpeg" alt="Edukasi P3K" class="w-full h-full object-contain">
+            <span class="absolute top-3 left-3 bg-rose-600 text-white text-[10px] font-bold px-3 py-1 rounded-full z-10 shadow">First Aid</span>
+          </div>
+          <div class="p-6">
+            <h4 class="font-bold text-slate-900 text-base mb-1.5">Pelatihan Tanggap Darurat P3K</h4>
+            <p class="text-xs text-slate-500 leading-relaxed">Simulasi penanganan cedera ringan dan dasar pertolongan pertama bagi pengelola wisata.</p>
+          </div>
+        </div>
+
+        <!-- Foto 3 -->
+        <div class="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 group flex flex-col justify-between">
+          <div class="h-64 overflow-hidden bg-slate-900 relative flex items-center justify-center">
+            <img src="kegiatan3.jpeg" alt="Kampanye Higienis" class="w-full h-full object-contain">
+            <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-3 py-1 rounded-full z-10 shadow">Campaign</span>
+          </div>
+          <div class="p-6">
+            <h4 class="font-bold text-slate-900 text-base mb-1.5">Sosialisasi Sadar Sanitasi</h4>
+            <p class="text-xs text-slate-500 leading-relaxed">Penyuluhan pentingnya fasilitas cuci tangan, air bersih, dan pengelolaan sampah mandiri.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SECTION 2: ARTIKEL & TIPS KESEHATAN -->
+    <div>
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">Blog & Artikel</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">Tips & Wawasan Pariwisata Sehat</h2>
+        </div>
+        <p class="text-xs text-slate-500">Artikel pilihan seputar gaya hidup higienis saat rekreasi.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- Artikel 1 -->
+        <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 text-[11px] text-teal-600 font-semibold mb-3">
+              <span><i class="fa-regular fa-calendar"></i> 28 Oktober 2026</span> • <span>3 Menit Baca</span>
+            </div>
+            <h3 class="font-bold text-slate-900 text-base sm:text-lg mb-2 hover:text-teal-600 transition cursor-pointer">Pentingnya Membawa Tumbler Sendiri Saat Rekreasi Outdoor</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Mengurangi sampah botol plastik sekali pakai sekaligus menjaga tubuh tetap terhidrasi dengan baik di bawah terik matahari.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-bold text-slate-500">Oleh Tim KEKASIH</span>
+            <span class="text-xs text-teal-600 font-semibold cursor-pointer hover:underline">Baca Selengkapnya &rarr;</span>
+          </div>
+        </div>
+
+        <!-- Artikel 2 -->
+        <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 text-[11px] text-teal-600 font-semibold mb-3">
+              <span><i class="fa-regular fa-calendar"></i> 25 Oktober 2026</span> • <span>4 Menit Baca</span>
+            </div>
+            <h3 class="font-bold text-slate-900 text-base sm:text-lg mb-2 hover:text-teal-600 transition cursor-pointer">Mengenal Metode R.I.C.E untuk Penanganan Kaki Terkilir di Alam Bebas</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Jangan panik saat mengalami cedera kaki ringan saat mendaki atau berjalan jauh. Kenali langkah awal Rest, Ice, Compression, dan Elevation.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-bold text-slate-500">Oleh Tim KEKASIH</span>
+            <span class="text-xs text-teal-600 font-semibold cursor-pointer hover:underline">Baca Selengkapnya &rarr;</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <div class="fixed bottom-6 right-6 z-50">
+    <a href="https://wa.me/" target="_blank" class="flex items-center gap-2 bg-emerald-600 text-white px-4 py-3 rounded-full shadow-2xl hover:bg-emerald-700 transition font-semibold text-xs tracking-wide">
+      <i class="fa-brands fa-whatsapp text-lg"></i> Tanya Tim KEKASIH
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 py-8 text-xs text-center border-t border-slate-800 mt-auto">
+    <p class="font-semibold text-slate-200">KEKASIH (Keke Ajak Bersih, Sehat, dan Higienis)</p>
+    <p class="mt-1">&copy; 2026 Media KEKASIH • Balikpapan Nyaman</p>
+  </footer>
+</body>
+</html>

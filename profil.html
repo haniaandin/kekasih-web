@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KEKASIH - Profil & Filosofi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { title: ['"Bebas Neue"', 'sans-serif'], sans: ['"Plus Jakarta Sans"', 'sans-serif'] } } } }
+  </script>
+  <style>
+    .bg-pattern {
+      background-color: #0d5c63; 
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(0, 0, 0, 0.15) 0%, transparent 40%),
+        linear-gradient(135deg, #116771 0%, #0d5c63 50%, #08434a 100%);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+  <!-- TOP BAR -->
+  <div class="bg-slate-900 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <span>Gerakan Wisata Bersih, Sehat & Higienis • Balikpapan Nyaman</span>
+      <a href="https://instagram.com/si.kekasih" target="_blank" class="hover:text-teal-300 font-semibold"><i class="fa-brands fa-instagram"></i> @si.kekasih</a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="logo-kekasih.jpeg" alt="Logo KEKASIH" class="w-10 h-10 rounded-xl object-cover shadow-md border border-teal-200">
+        <div>
+          <span class="font-title tracking-wider text-2xl text-teal-700 leading-none block">KEKASIH</span>
+          <span class="text-[10px] font-semibold text-slate-500 uppercase block">Keke Ajak Bersih, Sehat & Higienis</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-6 font-medium text-slate-600 text-sm">
+        <a href="index.html" class="text-teal-600 font-bold">Beranda</a>
+        <a href="profil.html" class="hover:text-teal-600 transition">Profil & Filosofi</a>
+        <a href="p3k.html" class="hover:text-teal-600 transition">Pertolongan Pertama</a>
+        <a href="edukasi.html" class="hover:text-teal-600 transition">Edukasi & PHBS</a>
+        <a href="galeri.html" class="hover:text-teal-600 transition">Galeri & Artikel</a>
+        <a href="kontak.html" class="hover:text-teal-600 transition">Kontak</a>
+      </div>
+      <a href="p3k.html" class="px-4 py-2 rounded-full bg-teal-600 text-white text-xs font-semibold hover:bg-teal-700 transition shadow-sm">Panduan Darurat</a>
+    </div>
+  </nav>
+
+  <!-- HEADER SECTION DENGAN GRADASI -->
+  <header class="bg-pattern text-white py-12 px-4 shadow-md relative overflow-hidden text-center">
+    <div class="absolute -top-12 -left-12 w-64 h-64 bg-emerald-400/10 rounded-full blur-2xl pointer-events-none"></div>
+    <div class="max-w-3xl mx-auto relative z-10 space-y-2">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-[11px] font-semibold uppercase tracking-wider text-teal-100">
+        <i class="fa-solid fa-seedling text-emerald-300"></i> Filosofi Gerakan
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight">Profil & Makna Nilai KEKASIH</h1>
+      <p class="text-teal-100 text-xs sm:text-sm max-w-xl mx-auto">Mengenal lebih dekat latar belakang dan arti mendalam dari pilar Sehat, Bersih, serta Higienis.</p>
+    </div>
+  </header>
+
+  <!-- CONTENT CONTAINER -->
+  <main class="flex-grow py-12 max-w-6xl mx-auto px-4 space-y-12">
+    
+    <!-- GRID 3 PILAR UTAMA -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Pilar 1: Sehat -->
+      <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between group">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center text-xl font-bold mb-6 group-hover:bg-rose-600 group-hover:text-white transition shadow-sm">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <span class="text-[10px] uppercase font-bold tracking-wider text-rose-600 bg-rose-50 px-2.5 py-1 rounded-full">Pilar 01</span>
+          <h3 class="font-bold text-slate-900 text-xl mt-3 mb-3">Nilai Sehat</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Tercermin dari simbol tanda "+" dan hati yang menegaskan fokus program pada kesiapan edukasi medis darurat, pertolongan pertama, dan keselamatan fisik pengunjung.</p>
+        </div>
+        <div class="mt-8 pt-4 border-t border-slate-100 text-xs font-semibold text-rose-600 flex items-center gap-1.5">
+          <i class="fa-solid fa-shield-heart"></i> Keselamatan Utama
+        </div>
+      </div>
+
+      <!-- Pilar 2: Bersih -->
+      <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between group">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-teal-50 text-teal-700 flex items-center justify-center text-xl font-bold mb-6 group-hover:bg-teal-600 group-hover:text-white transition shadow-sm">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          <span class="text-[10px] uppercase font-bold tracking-wider text-teal-700 bg-teal-50 px-2.5 py-1 rounded-full">Pilar 02</span>
+          <h3 class="font-bold text-slate-900 text-xl mt-3 mb-3">Nilai Bersih</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Diwakili oleh elemen dedaunan dan gradasi hijau yang menggambarkan lingkungan wisata asri, segar, bebas dari sampah plastik, serta lestari alamnya.</p>
+        </div>
+        <div class="mt-8 pt-4 border-t border-slate-100 text-xs font-semibold text-teal-700 flex items-center gap-1.5">
+          <i class="fa-solid fa-earth-asia"></i> Lestari Alam Wisata
+        </div>
+      </div>
+
+      <!-- Pilar 3: Higienis -->
+      <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between group">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-cyan-50 text-cyan-700 flex items-center justify-center text-xl font-bold mb-6 group-hover:bg-cyan-600 group-hover:text-white transition shadow-sm">
+            <i class="fa-solid fa-pump-soap"></i>
+          </div>
+          <span class="text-[10px] uppercase font-bold tracking-wider text-cyan-700 bg-cyan-50 px-2.5 py-1 rounded-full">Pilar 03</span>
+          <h3 class="font-bold text-slate-900 text-xl mt-3 mb-3">Nilai Higienis</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Tercermin dari tata kelola fasilitas sanitasi, ketersediaan air bersih, wastafel cuci tangan, serta penerapan standar kebersihan pribadi di tempat rekreasi.</p>
+        </div>
+        <div class="mt-8 pt-4 border-t border-slate-100 text-xs font-semibold text-cyan-700 flex items-center gap-1.5">
+          <i class="fa-solid fa-hands-bubbles"></i> Sanitasi & PHBS
+        </div>
+      </div>
+
+    </div>
+
+   <!-- PROFIL ANGGOTA KELOMPOK KEKASIH + JOBDESK -->
+    <section id="profil-anggota" class="space-y-8 pt-4">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-[11px] font-bold uppercase tracking-wider text-teal-700">
+          <i class="fa-solid fa-users"></i> Anggota Kelompok KEKASIH
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Profil Anggota &amp; Jobdesk</h2>
+        <p class="text-xs sm:text-sm text-slate-600">Mengenal lebih dekat para penggerak edukasi wisata bersih, sehat, dan higienis beserta pembagian tugasnya.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <article class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col">
+          <div class="w-full aspect-[4/5] rounded-2xl overflow-hidden bg-teal-50 mb-4 border border-slate-100">
+            <img src="foto anggota1.png" alt="Foto Arni Angelsi Dewi Amesti" class="w-full h-full object-cover object-top">
+          </div>
+          <h3 class="font-bold text-slate-900 text-base leading-snug mb-1.5">Arni Angelsi Dewi Amesti</h3>
+          <p class="text-xs text-slate-600 leading-relaxed flex-grow">
+            Mahasiswa semester 3 S1 Keperawatan UMKT (NIM 2511102411124) yang gemar menonton film/series, mendengarkan musik, menulis, dan menggambar. Berkomitmen menjadi pribadi disiplin, peduli, serta bertanggung jawab dalam pelayanan keperawatan.
+          </p>
+          <div class="mt-3 pt-3 border-t border-slate-100 text-[11px] text-slate-600 space-y-1">
+            <span class="font-bold text-teal-700 block uppercase tracking-wide text-[10px]">Jobdesk</span>
+            <ul class="list-disc pl-4 space-y-0.5">
+              <li>Halaman Galeri &amp; Artikel: foto, caption, dan artikel</li>
+            </ul>
+          </div>
+          <a href="https://instagram.com/an_agl" target="_blank" class="mt-3 pt-3 border-t border-slate-100 text-[11px] font-semibold text-teal-700 hover:text-teal-600 inline-flex items-center gap-1.5">
+            <i class="fa-brands fa-instagram"></i> @an_agl
+          </a>
+        </article>
+
+        <article class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col">
+          <div class="w-full aspect-[4/5] rounded-2xl overflow-hidden bg-teal-50 mb-4 border border-slate-100">
+            <img src="foto anggota5.jpeg" alt="Foto Tankeke" class="w-full h-full object-cover object-top">
+          </div>
+          <h3 class="font-bold text-slate-900 text-base leading-snug mb-1.5">Tankeke</h3>
+          <p class="text-xs text-slate-600 leading-relaxed flex-grow">
+            Mahasiswi RPL semester 3 S1 Keperawatan UMKT (NIM 2511102411230), model profesional, Putri Pariwisata Kota Balikpapan 2025, serta RU’1 Putri Pariwisata Kaltim 2025. Memandang keperawatan sebagai pelayanan empatik dan humanis untuk meningkatkan kualitas hidup masyarakat.
+          </p>
+          <div class="mt-3 pt-3 border-t border-slate-100 text-[11px] text-slate-600 space-y-1">
+            <span class="font-bold text-teal-700 block uppercase tracking-wide text-[10px]">Jobdesk</span>
+            <ul class="list-disc pl-4 space-y-0.5">
+              <li>Konsep, desain dasar, dan logo</li>
+              <li>Halaman Beranda dan Pertolongan Pertama</li>
+              <li>Membuat profil kelompok (nama, foto, dan peran tiap anggota)</li>
+              <li>Menu navigasi dan tampilan di HP</li>
+              <li>Menggabungkan semua halaman, revisi akhir, dan publish</li>
+            </ul>
+          </div>
+          <a href="https://www.instagram.com/tankekee_" target="_blank" class="mt-3 pt-3 border-t border-slate-100 text-[11px] font-semibold text-teal-700 hover:text-teal-600 inline-flex items-center gap-1.5">
+            <i class="fa-brands fa-instagram"></i> @tankekee_
+          </a>
+        </article>
+
+        <article class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col">
+          <div class="w-full aspect-[4/5] rounded-2xl overflow-hidden bg-teal-50 mb-4 border border-slate-100">
+            <img src="foto anggota3.png" alt="Foto A. Sy. Nadia Winni Zharfanissa" class="w-full h-full object-cover object-top">
+          </div>
+          <h3 class="font-bold text-slate-900 text-base leading-snug mb-1.5">A. Sy. Nadia Winni Zharfanissa</h3>
+          <p class="text-xs text-slate-600 leading-relaxed flex-grow">
+            Mahasiswa semester 3 Keperawatan UMKT (NIM 2511102411012) yang gemar mendengarkan musik, menonton film atau drama, serta mulai tertarik membaca buku. Ingin terus belajar, menambah pengalaman, dan mengembangkan kemampuan diri sebagai bekal masa depan.
+          </p>
+          <div class="mt-3 pt-3 border-t border-slate-100 text-[11px] text-slate-600 space-y-1">
+            <span class="font-bold text-teal-700 block uppercase tracking-wide text-[10px]">Jobdesk</span>
+            <ul class="list-disc pl-4 space-y-0.5">
+              <li>Halaman Profil &amp; Filosofi: isi dan tata letak</li>
+            </ul>
+          </div>
+          <a href="https://instagram.com/yyaayaa.aa" target="_blank" class="mt-3 pt-3 border-t border-slate-100 text-[11px] font-semibold text-teal-700 hover:text-teal-600 inline-flex items-center gap-1.5">
+            <i class="fa-brands fa-instagram"></i> @yyaayaa.aa
+          </a>
+        </article>
+
+        <article class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col">
+          <div class="w-full aspect-[4/5] rounded-2xl overflow-hidden bg-teal-50 mb-4 border border-slate-100">
+            <img src="foto anggota4.png" alt="Foto Farras Keisha Anugrah" class="w-full h-full object-cover object-top">
+          </div>
+          <h3 class="font-bold text-slate-900 text-base leading-snug mb-1.5">Farras Keisha Anugrah</h3>
+          <p class="text-xs text-slate-600 leading-relaxed flex-grow">
+            Mahasiswa semester 3 S1 Keperawatan UMKT (NIM 2511102411125) yang menyukai tontonan horor, kriminal, dan thriller, serta gemar berkemah dan perjalanan keluarga menjelajah hidden gem. Ingin terus memperluas wawasan, mengembangkan keterampilan, dan menjadi pribadi disiplin, peduli, serta bertanggung jawab.
+          </p>
+          <div class="mt-3 pt-3 border-t border-slate-100 text-[11px] text-slate-600 space-y-1">
+            <span class="font-bold text-teal-700 block uppercase tracking-wide text-[10px]">Jobdesk</span>
+            <ul class="list-disc pl-4 space-y-0.5">
+              <li>Halaman Kontak: info kontak dan media sosial</li>
+              <li>Mengetes semua tombol dan link</li>
+            </ul>
+          </div>
+          <a href="https://instagram.com/farraskeishaa" target="_blank" class="mt-3 pt-3 border-t border-slate-100 text-[11px] font-semibold text-teal-700 hover:text-teal-600 inline-flex items-center gap-1.5">
+            <i class="fa-brands fa-instagram"></i> @farraskeishaa
+          </a>
+        </article>
+
+        <article class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col">
+          <div class="w-full aspect-[4/5] rounded-2xl overflow-hidden bg-teal-50 mb-4 border border-slate-100">
+            <img src="foto anggota2.png" alt="Foto Nayla Cahaya Fadillah" class="w-full h-full object-cover object-top">
+          </div>
+          <h3 class="font-bold text-slate-900 text-base leading-snug mb-1.5">Nayla Cahaya Fadillah</h3>
+          <p class="text-xs text-slate-600 leading-relaxed flex-grow">
+            Mahasiswa semester 3 Keperawatan UMKT (NIM 2511102411028) yang rutin lari mingguan, gemar fundive, menonton bioskop, self-reward, serta touring. Senang mengeksplor hal baru, berkembang lewat tiap proses, dan siap menghadapi tantangan.
+          </p>
+          <div class="mt-3 pt-3 border-t border-slate-100 text-[11px] text-slate-600 space-y-1">
+            <span class="font-bold text-teal-700 block uppercase tracking-wide text-[10px]">Jobdesk</span>
+            <ul class="list-disc pl-4 space-y-0.5">
+              <li>Halaman Edukasi &amp; PHBS: materi dan sumbernya</li>
+            </ul>
+          </div>
+          <a href="https://instagram.com/kelnayy24" target="_blank" class="mt-3 pt-3 border-t border-slate-100 text-[11px] font-semibold text-teal-700 hover:text-teal-600 inline-flex items-center gap-1.5">
+            <i class="fa-brands fa-instagram"></i> @kelnayy24
+          </a>
+        </article>
+
+        <article class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col">
+          <div class="w-full aspect-[4/5] rounded-2xl overflow-hidden bg-teal-50 mb-4 border border-slate-100">
+            <img src="foto anggota6.png" alt="Foto Nazwa Putri Arros Suhadi" class="w-full h-full object-cover object-top">
+          </div>
+          <h3 class="font-bold text-slate-900 text-base leading-snug mb-1.5">Nazwa Putri Arros Suhadi</h3>
+          <p class="text-xs text-slate-600 leading-relaxed flex-grow">
+            Mahasiswa semester 3 Keperawatan UMKT (NIM 2511102411180) yang gemar menonton film dan shopping untuk melepas penat. Termotivasi terus belajar, memperluas wawasan, serta mengasah kepekaan dan keterampilan diri menuju masa depan.
+          </p>
+          <div class="mt-3 pt-3 border-t border-slate-100 text-[11px] text-slate-600 space-y-1">
+            <span class="font-bold text-teal-700 block uppercase tracking-wide text-[10px]">Jobdesk</span>
+            <ul class="list-disc pl-4 space-y-0.5">
+              <li>Mengecek materi P3K/BHD dengan sumber resmi</li>
+              <li>Cek ejaan dan menyusun laporan tugas</li>
+            </ul>
+          </div>
+          <a href="https://instagram.com/secnjw_" target="_blank" class="mt-3 pt-3 border-t border-slate-100 text-[11px] font-semibold text-teal-700 hover:text-teal-600 inline-flex items-center gap-1.5">
+            <i class="fa-brands fa-instagram"></i> @secnjw_
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- BANNER TAMBAHAN MISI KEKASIH -->
+    <div class="bg-slate-900 text-white p-8 sm:p-10 rounded-3xl shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 border border-slate-800">
+      <div class="space-y-3 text-center md:text-left">
+        <span class="bg-teal-500/20 text-teal-300 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full border border-teal-500/30">Komitmen Kami</span>
+        <h3 class="text-2xl font-bold font-title tracking-wide">Mewujudkan Wisata Balikpapan Nyaman</h3>
+        <p class="text-xs text-slate-300 max-w-2xl leading-relaxed">Melalui gerakan KEKASIH, kami berkomitmen untuk mengedukasi masyarakat, wisatawan, dan pengelola destinasi agar sadar pentingnya kebersihan dan kesiapsiagaan darurat demi pariwisata berkelanjutan.</p>
+      </div>
+      <a href="edukasi.html" class="px-6 py-3.5 rounded-2xl bg-teal-600 text-white font-bold text-xs hover:bg-teal-700 transition shadow-lg shrink-0 flex items-center gap-2">
+        <i class="fa-solid fa-arrow-right"></i> Lihat Edukasi PHBS
+      </a>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 py-8 text-xs text-center border-t border-slate-800 mt-auto">
+    <p class="font-semibold text-slate-200">KEKASIH (Keke Ajak Bersih, Sehat, dan Higienis)</p>
+    <p class="mt-1">&copy; 2026 Media KEKASIH • Balikpapan Nyaman</p>
+  </footer>
+</body>
+</html>
